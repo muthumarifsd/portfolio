@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section success-page">
+  <div class="glass-card" data-aos="fade-up">
+    <h2>Message sent successfully</h2>
+    <p>Thank you for reaching out. I will be in touch shortly.</p>
+    <a href="{{ url_for('main.index') }}" class="btn primary-btn">Back to Home</a>
+  </div>
+</section>
+{% endblock %}
