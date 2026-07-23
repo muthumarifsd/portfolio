@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Portfolio icon">
-  <rect width="512" height="512" rx="120" fill="#0D1117" />
-  <path d="M160 170h192a40 40 0 0 1 40 40v92a40 40 0 0 1-40 40H160a40 40 0 0 1-40-40v-92a40 40 0 0 1 40-40Z" fill="#00D9FF" />
-  <path d="M200 230h112" stroke="#ffffff" stroke-width="18" stroke-linecap="round" />
-  <path d="M200 276h76" stroke="#ffffff" stroke-width="18" stroke-linecap="round" />
-  <circle cx="352" cy="182" r="24" fill="#6C63FF" />
-</svg>
